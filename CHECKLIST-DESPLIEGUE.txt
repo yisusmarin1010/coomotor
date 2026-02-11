@@ -1,0 +1,148 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║     ✅ CHECKLIST DE DESPLIEGUE - RENDER.COM (GRATIS)        ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 ANTES DE EMPEZAR:
+  ☐ Tengo cuenta de GitHub (o la crearé)
+  ☐ Tengo acceso a Azure Portal (para configurar firewall)
+  ☐ Tengo el password de Azure SQL Database
+
+═══════════════════════════════════════════════════════════════
+
+🔹 PASO 1: SUBIR A GITHUB (5 min)
+  ☐ Abrir terminal en VS Code (Ctrl + `)
+  ☐ Ejecutar: git init
+  ☐ Ejecutar: git add .
+  ☐ Ejecutar: git commit -m "Sistema Regalos Coomotor"
+  ☐ Presionar Ctrl+Shift+P
+  ☐ Escribir: "Publish to GitHub"
+  ☐ Seleccionar: "public repository"
+  ☐ Nombre: coomotor-regalos
+  ☐ Esperar que termine de subir
+  
+  ✅ VERIFICAR: Ver repositorio en github.com
+
+═══════════════════════════════════════════════════════════════
+
+🔹 PASO 2: CREAR CUENTA RENDER (2 min)
+  ☐ Ir a: https://render.com
+  ☐ Click: "Get Started for Free"
+  ☐ Click: "Sign up with GitHub"
+  ☐ Autorizar Render
+  
+  ✅ VERIFICAR: Estás en Render Dashboard
+
+═══════════════════════════════════════════════════════════════
+
+🔹 PASO 3: DESPLEGAR EN RENDER (5 min)
+  ☐ Click: "New +" → "Web Service"
+  ☐ Seleccionar repositorio: coomotor-regalos
+  ☐ Configurar:
+      ☐ Name: coomotor-regalos
+      ☐ Region: Oregon (US West)
+      ☐ Branch: main
+      ☐ Runtime: Node
+      ☐ Build Command: npm install
+      ☐ Start Command: npm start
+      ☐ Instance Type: Free
+  
+  ☐ Click: "Advanced" (para variables)
+  
+  ☐ Agregar variables (una por una):
+      ☐ DB_SERVER = coomotorneiva.database.windows.net
+      ☐ DB_DATABASE = coomotor_regalos
+      ☐ DB_USER = admincoomotor
+      ☐ DB_PASSWORD = [TU_PASSWORD_AQUI]
+      ☐ DB_PORT = 1433
+      ☐ SMTP_HOST = smtp.gmail.com
+      ☐ SMTP_PORT = 587
+      ☐ SMTP_USER = coomotorneivasistemaderegalos@gmail.com
+      ☐ SMTP_PASS = btgk ihhs miqg vhdv
+      ☐ JWT_SECRET = ca97498306afbc1c5a9ba4647783c7bfebc6d68a1245837d706c032ef4e09938dddbdc649e65638bee1fc07374706a3548a7eb2309d60daed682a7d2cfb725439
+      ☐ NODE_ENV = production
+      ☐ PORT = 10000
+      ☐ FRONTEND_URL = https://coomotor-regalos.onrender.com
+  
+  ☐ Click: "Create Web Service"
+  ☐ Esperar 3-5 minutos (ver logs)
+  ☐ Cuando diga "Live" está listo
+  
+  ✅ VERIFICAR: Ver "Live" en verde
+
+═══════════════════════════════════════════════════════════════
+
+🔹 PASO 4: CONFIGURAR AZURE SQL (3 min)
+  ☐ Ir a: https://portal.azure.com
+  ☐ Buscar: coomotor_regalos (tu base de datos)
+  ☐ Click: "Networking" o "Firewalls and virtual networks"
+  ☐ Activar: "Allow Azure services..." = ON
+  ☐ Agregar regla de firewall:
+      ☐ Rule name: Render
+      ☐ Start IP: 0.0.0.0
+      ☐ End IP: 255.255.255.255
+  ☐ Click: "Save" (arriba)
+  
+  ✅ VERIFICAR: Regla guardada correctamente
+
+═══════════════════════════════════════════════════════════════
+
+🔹 PASO 5: PROBAR LA APLICACIÓN (2 min)
+  ☐ Abrir en navegador:
+      https://coomotor-regalos.onrender.com/sistema-regalos/index.html
+  
+  ☐ Esperar 30-60 segundos (primera carga)
+  
+  ☐ Probar login:
+      https://coomotor-regalos.onrender.com/sistema-regalos/auth/login.html
+      Email: admin@coomotor.com
+      Password: admin123
+  
+  ☐ Verificar dashboard admin funciona
+  
+  ✅ VERIFICAR: Todo carga correctamente
+
+═══════════════════════════════════════════════════════════════
+
+🔹 PASO 6: PROBAR EN CELULAR (1 min)
+  ☐ Abrir en celular:
+      https://coomotor-regalos.onrender.com/sistema-regalos/index.html
+  
+  ☐ Probar navegación
+  ☐ Probar login
+  ☐ Probar registro
+  
+  ✅ VERIFICAR: Funciona en móvil
+
+═══════════════════════════════════════════════════════════════
+
+🎉 ¡COMPLETADO!
+
+Tu aplicación está en línea y accesible desde cualquier dispositivo.
+
+📱 URL PARA COMPARTIR:
+https://coomotor-regalos.onrender.com/sistema-regalos/index.html
+
+💰 COSTO: $0 USD/mes (100% GRATIS)
+
+═══════════════════════════════════════════════════════════════
+
+📞 SI ALGO NO FUNCIONA:
+
+1. Ver logs en Render Dashboard
+2. Verificar variables de entorno
+3. Verificar firewall de Azure SQL
+4. Leer: DESPLIEGUE-GRATIS-RENDER.md
+
+═══════════════════════════════════════════════════════════════
+
+🔄 PARA ACTUALIZAR EN EL FUTURO:
+
+git add .
+git commit -m "Descripción del cambio"
+git push
+
+Render desplegará automáticamente en 2-3 minutos.
+
+═══════════════════════════════════════════════════════════════

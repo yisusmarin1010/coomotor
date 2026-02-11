@@ -1,0 +1,121 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║              🌐 URLs DE TU APLICACIÓN EN LÍNEA              ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+🏠 DOMINIO PRINCIPAL:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+https://coomotor-regalos.onrender.com
+
+
+📱 PÁGINAS PRINCIPALES (Para compartir):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏠 Página de Inicio:
+https://coomotor-regalos.onrender.com/sistema-regalos/index.html
+
+🔐 Login:
+https://coomotor-regalos.onrender.com/sistema-regalos/auth/login.html
+
+📝 Registro:
+https://coomotor-regalos.onrender.com/sistema-regalos/auth/registro.html
+
+📞 Contacto:
+https://coomotor-regalos.onrender.com/sistema-regalos/contacto.html
+
+
+👨‍💼 DASHBOARDS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+👔 Dashboard Admin:
+https://coomotor-regalos.onrender.com/sistema-regalos/dashboards/admin.html
+
+👤 Dashboard Empleado:
+https://coomotor-regalos.onrender.com/sistema-regalos/dashboards/empleado.html
+
+📊 Reportes:
+https://coomotor-regalos.onrender.com/sistema-regalos/dashboards/reportes.html
+
+
+🔑 CREDENCIALES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+👨‍💼 Administrador:
+Email: admin@coomotor.com
+Password: admin123
+
+
+📲 PARA COMPARTIR EN WHATSAPP:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+¡Mira el sistema de regalos de Coomotor! 🎁
+
+Regístrate aquí:
+https://coomotor-regalos.onrender.com/sistema-regalos/index.html
+
+
+🔗 API ENDPOINTS (Para desarrollo):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Health Check:
+https://coomotor-regalos.onrender.com/api/health
+
+Login:
+https://coomotor-regalos.onrender.com/api/usuarios/login
+
+Registro:
+https://coomotor-regalos.onrender.com/api/usuarios/register
+
+
+⚠️ IMPORTANTE - PRIMERA CARGA:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⏱️  Primera vez: 30-60 segundos (plan gratis)
+⚡ Después: Rápida
+😴 Si no se usa por 15 min: Se "duerme"
+🔄 Próxima carga: 30 segundos
+✅ Luego: Rápida de nuevo
+
+
+💰 COSTO:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+$0 USD/mes (100% GRATIS)
+
+
+📱 CREAR QR CODE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Ir a: https://www.qr-code-generator.com/
+2. Pegar: https://coomotor-regalos.onrender.com/sistema-regalos/index.html
+3. Descargar QR
+4. Compartir
+
+
+🔄 ACTUALIZAR LA APP:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+git add .
+git commit -m "Descripción"
+git push
+
+Render desplegará automáticamente en 2-3 minutos.
+
+
+📚 DOCUMENTACIÓN:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 Guía simple: PASOS-SIMPLES-RENDER.md
+📋 Checklist: CHECKLIST-DESPLIEGUE.txt
+📘 Completa: DESPLIEGUE-GRATIS-RENDER.md
+📝 Resumen: RESUMEN-DESPLIEGUE.md
+
+
+═══════════════════════════════════════════════════════════════
+
+🎉 ¡Tu aplicación está lista para ser desplegada!
+
+Sigue los pasos en: PASOS-SIMPLES-RENDER.md
+
+═══════════════════════════════════════════════════════════════

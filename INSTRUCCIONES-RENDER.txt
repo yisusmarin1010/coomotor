@@ -1,0 +1,122 @@
+# 🚀 INSTRUCCIONES DE DESPLIEGUE EN RENDER
+
+## ✅ Archivos Preparados
+
+Los siguientes archivos han sido creados/actualizados:
+- ✓ render.yaml (configuración de Render)
+- ✓ .gitignore (archivos a ignorar)
+- ✓ .env.example (ejemplo de variables)
+- ✓ package.json (actualizado)
+
+## 📋 PASOS A SEGUIR
+
+### 1. Subir a GitHub
+
+```bash
+# Inicializar Git (si no lo has hecho)
+git init
+
+# Agregar archivos
+git add .
+
+# Hacer commit
+git commit -m "Preparado para Render"
+
+# Crear repositorio en GitHub:
+# - Ir a https://github.com/new
+# - Nombre: coomotor-regalos
+# - Público
+# - No agregar README, .gitignore ni licencia
+
+# Conectar y subir
+git remote add origin https://github.com/TU_USUARIO/coomotor-regalos.git
+git branch -M main
+git push -u origin main
+```
+
+### 2. Desplegar en Render
+
+1. Ir a https://render.com
+2. Registrarse con GitHub (gratis)
+3. New + → Web Service
+4. Conectar tu repositorio
+5. Configurar:
+   - Name: coomotor-regalos
+   - Region: Oregon
+   - Branch: main
+   - Runtime: Node
+   - Build: npm install
+   - Start: npm start
+   - Plan: Free
+
+6. Agregar variables de entorno:
+   ```
+   DB_SERVER = coomotorneiva.database.windows.net
+   DB_DATABASE = coomotor_regalos
+   DB_USER = admincoomotor
+   DB_PASSWORD = [tu_password]
+   DB_PORT = 1433
+   
+   SMTP_HOST = smtp.gmail.com
+   SMTP_PORT = 587
+   SMTP_USER = coomotorneivasistemaderegalos@gmail.com
+   SMTP_PASS = btgk ihhs miqg vhdv
+   
+   JWT_SECRET = ca97498306afbc1c5a9ba4647783c7bfebc6d68a1245837d706c032ef4e09938dddbdc649e65638be1fc07374706a3548a7eb2309d60daed682a7d2cfb725439
+   
+   NODE_ENV = production
+   PORT = 10000
+   
+   FRONTEND_URL = https://coomotor-regalos.onrender.com
+   ```
+
+7. Click "Create Web Service"
+
+### 3. Configurar Azure SQL Firewall
+
+1. Azure Portal → Tu SQL Database
+2. Firewalls and virtual networks
+3. Allow Azure services: ON
+4. Agregar regla:
+   - Name: Render
+   - Start IP: 0.0.0.0
+   - End IP: 255.255.255.255
+5. Guardar
+
+### 4. Probar la Aplicación
+
+URL: https://coomotor-regalos.onrender.com
+
+Páginas:
+- Inicio: /sistema-regalos/index.html
+- Login: /sistema-regalos/auth/login.html
+- Admin: admin@coomotor.com / admin123
+
+## 📱 COMPARTIR EN CELULAR
+
+URL para compartir:
+https://coomotor-regalos.onrender.com/sistema-regalos/index.html
+
+## ⚠️ IMPORTANTE
+
+- Primera carga puede tomar 30-60 segundos (plan gratis)
+- Después será rápida
+- Se "duerme" después de 15 min sin uso
+- Totalmente GRATIS
+
+## 🔄 ACTUALIZAR
+
+Cada cambio:
+```bash
+git add .
+git commit -m "Descripción"
+git push
+```
+
+Render desplegará automáticamente en 2-3 minutos.
+
+## 🆘 AYUDA
+
+Ver logs en Render Dashboard si hay problemas.
+
+Documentación completa: DESPLIEGUE-GRATIS-RENDER.md

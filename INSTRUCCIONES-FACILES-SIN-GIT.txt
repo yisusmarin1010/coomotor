@@ -1,0 +1,341 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║          🚀 DESPLIEGUE FÁCIL SIN GIT (10 MINUTOS)          ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+No tienes Git instalado, ¡no hay problema! 
+Voy a guiarte paso a paso de la forma MÁS FÁCIL.
+
+
+═══════════════════════════════════════════════════════════════
+
+
+📦 PASO 1: CREAR ZIP MANUALMENTE (3 minutos)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Ir a tu carpeta del proyecto:
+   C:\Users\gestion.humana\Pictures\mi_aplicativo_web
+
+2. Seleccionar ESTOS archivos y carpetas:
+   ☑ server.js
+   ☑ package.json
+   ☑ package-lock.json
+   ☑ .env.example
+   ☑ .gitignore
+   ☑ render.yaml
+   ☑ email-service.js
+   ☑ email-service-notifications.js
+   ☑ cron-alertas-plazo.js
+   ☑ sistema-regalos (carpeta completa)
+
+3. ⚠️ NO INCLUIR:
+   ☐ node_modules (si existe)
+   ☐ .env (tiene contraseñas)
+   ☐ archivos .md (documentación)
+
+4. Click derecho en los archivos seleccionados
+   → "Enviar a" → "Carpeta comprimida (ZIP)"
+
+5. Nombrar: coomotor-regalos.zip
+
+✅ ¡ZIP creado!
+
+
+═══════════════════════════════════════════════════════════════
+
+
+🌐 PASO 2: SUBIR A GITHUB (5 minutos)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Abrir navegador e ir a: https://github.com
+
+2. Si no tienes cuenta:
+   - Click "Sign up"
+   - Crear cuenta (gratis)
+   - Verificar email
+
+3. Si ya tienes cuenta:
+   - Click "Sign in"
+   - Iniciar sesión
+
+4. Click en el botón verde "New" (arriba a la derecha)
+
+5. Configurar repositorio:
+   - Repository name: coomotor-regalos
+   - Description: Sistema de Regalos Coomotor
+   - ☑ Public (seleccionar)
+   - ☐ NO marcar "Add a README file"
+   - ☐ NO marcar ".gitignore"
+   - ☐ NO marcar "license"
+
+6. Click "Create repository"
+
+7. En la página que aparece:
+   - Buscar el texto: "uploading an existing file"
+   - Click en ese link
+
+8. Arrastrar tu archivo: coomotor-regalos.zip
+   O click "choose your files" y seleccionarlo
+
+9. Esperar que suba (1-2 minutos)
+
+10. Escribir mensaje: "Sistema Regalos Coomotor"
+
+11. Click "Commit changes"
+
+✅ ¡Código en GitHub!
+
+
+═══════════════════════════════════════════════════════════════
+
+
+🚀 PASO 3: DESPLEGAR EN RENDER (5 minutos)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Abrir nueva pestaña: https://render.com
+
+2. Click "Get Started for Free"
+
+3. Click "Sign up with GitHub" (más fácil)
+
+4. Autorizar Render (permitir acceso)
+
+5. En Render Dashboard:
+   - Click "New +" (arriba a la derecha)
+   - Click "Web Service"
+
+6. Buscar tu repositorio: coomotor-regalos
+   - Click "Connect"
+
+7. Configurar (copiar exactamente):
+   
+   Name: coomotor-regalos
+   
+   Region: Oregon (US West)
+   
+   Branch: main
+   
+   Runtime: Node
+   
+   Build Command: npm install
+   
+   Start Command: npm start
+   
+   Instance Type: Free
+
+8. Scroll down y click "Advanced"
+
+9. Agregar variables de entorno (click "Add Environment Variable"):
+
+   Variable 1:
+   Key: DB_SERVER
+   Value: coomotorneiva.database.windows.net
+
+   Variable 2:
+   Key: DB_DATABASE
+   Value: coomotor_regalos
+
+   Variable 3:
+   Key: DB_USER
+   Value: admincoomotor
+
+   Variable 4:
+   Key: DB_PASSWORD
+   Value: [TU_PASSWORD_DE_AZURE_SQL]
+
+   Variable 5:
+   Key: DB_PORT
+   Value: 1433
+
+   Variable 6:
+   Key: SMTP_HOST
+   Value: smtp.gmail.com
+
+   Variable 7:
+   Key: SMTP_PORT
+   Value: 587
+
+   Variable 8:
+   Key: SMTP_USER
+   Value: coomotorneivasistemaderegalos@gmail.com
+
+   Variable 9:
+   Key: SMTP_PASS
+   Value: btgk ihhs miqg vhdv
+
+   Variable 10:
+   Key: JWT_SECRET
+   Value: ca97498306afbc1c5a9ba4647783c7bfebc6d68a1245837d706c032ef4e09938dddbdc649e65638bee1fc07374706a3548a7eb2309d60daed682a7d2cfb725439
+
+   Variable 11:
+   Key: NODE_ENV
+   Value: production
+
+   Variable 12:
+   Key: PORT
+   Value: 10000
+
+   Variable 13:
+   Key: FRONTEND_URL
+   Value: https://coomotor-regalos.onrender.com
+
+10. Click "Create Web Service" (abajo)
+
+11. ESPERAR 3-5 MINUTOS
+    - Verás logs en pantalla
+    - Cuando diga "Live" en verde, está listo
+
+✅ ¡Desplegado!
+
+
+═══════════════════════════════════════════════════════════════
+
+
+🔒 PASO 4: CONFIGURAR AZURE SQL (3 minutos)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Abrir nueva pestaña: https://portal.azure.com
+
+2. Iniciar sesión con tu cuenta de Azure
+
+3. En el buscador (arriba), escribir: coomotor_regalos
+
+4. Click en tu base de datos
+
+5. En el menú izquierdo, buscar y click:
+   "Networking" o "Firewalls and virtual networks"
+
+6. Activar (poner en ON):
+   "Allow Azure services and resources to access this server"
+
+7. En "Firewall rules", click "Add a firewall rule"
+
+8. Configurar:
+   Rule name: Render
+   Start IP: 0.0.0.0
+   End IP: 255.255.255.255
+
+9. Click "Save" (arriba)
+
+10. Esperar que diga "Successfully updated"
+
+✅ ¡Configurado!
+
+
+═══════════════════════════════════════════════════════════════
+
+
+🎉 PASO 5: ¡PROBAR! (2 minutos)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Volver a Render
+
+2. Copiar tu URL (aparece arriba):
+   https://coomotor-regalos.onrender.com
+
+3. Abrir en navegador:
+   https://coomotor-regalos.onrender.com/sistema-regalos/index.html
+
+4. ⏱️ ESPERAR 30-60 SEGUNDOS (primera carga - plan gratis)
+
+5. ¡Debería cargar la página!
+
+6. Probar login:
+   https://coomotor-regalos.onrender.com/sistema-regalos/auth/login.html
+   
+   Email: admin@coomotor.com
+   Password: admin123
+
+✅ ¡Funcionando!
+
+
+═══════════════════════════════════════════════════════════════
+
+
+📱 PASO 6: PROBAR EN CELULAR (1 minuto)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Tomar tu celular
+
+2. Abrir navegador (Chrome, Safari, etc.)
+
+3. Escribir:
+   https://coomotor-regalos.onrender.com/sistema-regalos/index.html
+
+4. ¡Debería funcionar!
+
+✅ ¡Accesible desde celular!
+
+
+═══════════════════════════════════════════════════════════════
+
+
+🎯 RESUMEN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Crear ZIP: 3 min
+✅ Subir a GitHub: 5 min
+✅ Desplegar en Render: 5 min
+✅ Configurar Azure: 3 min
+✅ Probar: 2 min
+
+TOTAL: 18 minutos
+
+
+═══════════════════════════════════════════════════════════════
+
+
+🌐 TU URL FINAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+https://coomotor-regalos.onrender.com/sistema-regalos/index.html
+
+
+═══════════════════════════════════════════════════════════════
+
+
+💰 COSTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+$0 USD/mes (100% GRATIS)
+
+
+═══════════════════════════════════════════════════════════════
+
+
+⚠️ IMPORTANTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Primera carga: 30-60 segundos (plan gratis)
+• Después: Rápida
+• Se "duerme" después de 15 min sin uso
+• Esto es NORMAL
+
+
+═══════════════════════════════════════════════════════════════
+
+
+🆘 SI ALGO NO FUNCIONA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. En Render, click en "Logs" para ver errores
+2. Verificar que todas las variables estén configuradas
+3. Verificar firewall de Azure SQL
+4. Esperar 60 segundos completos en primera carga
+
+
+═══════════════════════════════════════════════════════════════
+
+
+🎉 ¡ÉXITO!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ahora puedes compartir tu link por WhatsApp:
+
+"¡Mira el sistema de regalos de Coomotor! 🎁
+https://coomotor-regalos.onrender.com/sistema-regalos/index.html"
+
+
+═══════════════════════════════════════════════════════════════
